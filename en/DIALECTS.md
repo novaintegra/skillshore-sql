@@ -1,8 +1,8 @@
 # Differences between engines
 
-This table summarizes what changes between the lesson versions. PostgreSQL was fully tested; MySQL was tested on MariaDB; SQL Server and Oracle were **not tested**. Check each point against your version's documentation.
+This table summarizes what changes between the lesson versions. PostgreSQL was fully tested; MariaDB was tested on version 10.11; SQL Server and Oracle were **not tested**. Check each point against your version's documentation.
 
-| Topic | PostgreSQL | MySQL | SQL Server (T-SQL) | Oracle |
+| Topic | PostgreSQL | MariaDB | SQL Server (T-SQL) | Oracle |
 | --- | --- | --- | --- | --- |
 | Database | `CREATE DATABASE` | `CREATE DATABASE` | `CREATE DATABASE` + `GO` | A user is a schema: `CREATE USER` |
 | Auto-number | `GENERATED ALWAYS AS IDENTITY` | `AUTO_INCREMENT` | `IDENTITY(1,1)` | `GENERATED ALWAYS AS IDENTITY` (12c+) |
@@ -14,7 +14,7 @@ This table summarizes what changes between the lesson versions. PostgreSQL was f
 | `ROLLUP` / `CUBE` / `GROUPING SETS` | Yes | Only `WITH ROLLUP`; `CUBE` is emulated with `UNION` | Yes | Yes |
 | Recursive CTE | `WITH RECURSIVE` | `WITH RECURSIVE` | `WITH` | `WITH` (with a column list) or `CONNECT BY` |
 | Materialized view | `MATERIALIZED VIEW` | Not available: reloaded table | Indexed view (limited): a reloaded table is used | `MATERIALIZED VIEW` |
-| Return modified rows | `RETURNING` | Not available | `OUTPUT inserted.*` | `RETURNING ... INTO` (PL/SQL) |
+| Return modified rows | `RETURNING` | Only on `INSERT` and `DELETE` | `OUTPUT inserted.*` | `RETURNING ... INTO` (PL/SQL) |
 | Procedures | `plpgsql` + `CALL` | `DELIMITER //` + `CALL` | `CREATE OR ALTER PROCEDURE` + `EXEC` | PL/SQL + `/` |
 | Raise an error | `RAISE EXCEPTION` | `SIGNAL SQLSTATE` | `THROW` | `RAISE_APPLICATION_ERROR` |
 | Case-insensitive match | `ILIKE` | by default | by default | `LOWER(col) LIKE ...` |
@@ -22,8 +22,11 @@ This table summarizes what changes between the lesson versions. PostgreSQL was f
 | Execution plan | `EXPLAIN ANALYZE` | `EXPLAIN` | `SET STATISTICS IO ON` | `EXPLAIN PLAN` + `DBMS_XPLAN` |
 | Query without a table | `SELECT 1` | `SELECT 1` | `SELECT 1` | `SELECT 1 FROM dual` |
 
-## Known MySQL / MariaDB differences
+## If you use MySQL 8 instead of MariaDB
 
-- The variable in lesson 12 is `cte_max_recursion_depth` in MySQL and `max_recursive_iterations` in MariaDB.
+The `mariadb/` lessons were tested on MariaDB 10.11. MySQL 8 was not tested; these are the differences we know of:
+
+- The variable in lesson 5 is `cte_max_recursion_depth` in MySQL and `max_recursive_iterations` in MariaDB.
 - `GROUPING()` with `WITH ROLLUP` exists in MySQL 8 but not in MariaDB.
 - A `CHECK` violation error code is 3819 in MySQL and 4025 in MariaDB.
+- MySQL has no `RETURNING` on any statement.

@@ -1,4 +1,4 @@
-# SQL desde cero: PostgreSQL, MySQL, SQL Server y Oracle
+# SQL desde cero: PostgreSQL, MariaDB, SQL Server y Oracle
 
 Catorce lecciones prácticas con una sola base de datos de ejemplo (la tienda online `skillshore_shop`), escritas para cuatro motores. Mismas lecciones, mismos datos, mismas carpetas.
 
@@ -7,7 +7,7 @@ Catorce lecciones prácticas con una sola base de datos de ejemplo (la tienda on
 | Motor | Carpeta | Estado de las pruebas |
 | --- | --- | --- |
 | PostgreSQL | [`postgresql/`](postgresql) | Probado en PostgreSQL 16 |
-| MySQL | [`mysql/`](mysql) | Probado en MariaDB 10.11; no en MySQL 8 real (ver su README) |
+| MariaDB | [`mariadb/`](mariadb) | Probado en MariaDB 10.11 (para MySQL 8 hay notas) |
 | SQL Server (T-SQL) | [`sqlserver/`](sqlserver) | **Sin probar** |
 | Oracle | [`oracle/`](oracle) | **Sin probar** |
 

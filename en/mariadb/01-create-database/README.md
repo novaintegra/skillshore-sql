@@ -1,0 +1,14 @@
+# Lesson 1: create the database
+
+You create `skillshore_shop`, the online coffee-shop database used in every lesson.
+
+**Engine:** MariaDB. Each lesson is a `.sql` file you run in order.
+
+```bash
+mariadb -u root -p < 01-create-database/lesson.sql
+```
+
+## Practice
+
+1. Change the database name and run it again.
+2. Run `SHOW DATABASES;` to list all databases.
