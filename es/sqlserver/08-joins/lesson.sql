@@ -1,0 +1,43 @@
+-- Lección 8: JOIN (inner, left, right, full outer)
+USE skillshore_shop;
+GO
+
+SELECT o.order_id, c.name AS customer, o.order_date, o.status
+FROM orders o
+INNER JOIN customers c ON c.customer_id = o.customer_id
+ORDER BY o.order_id;
+
+-- LEFT JOIN: clientes sin pedidos
+SELECT c.name, o.order_id
+FROM customers c
+LEFT JOIN orders o ON o.customer_id = c.customer_id
+WHERE o.order_id IS NULL;
+
+-- RIGHT JOIN: categorías sin productos
+SELECT p.name AS product, c.name AS category
+FROM products p
+RIGHT JOIN categories c ON c.category_id = p.category_id
+WHERE p.product_id IS NULL;
+
+-- FULL OUTER JOIN
+SELECT p.name AS product, c.name AS category
+FROM products p
+FULL OUTER JOIN categories c ON c.category_id = p.category_id
+WHERE p.product_id IS NULL OR c.category_id IS NULL;
+
+SELECT o.order_id, c.name AS customer, p.name AS product,
+       i.quantity, i.quantity * i.unit_price AS subtotal
+FROM orders o
+JOIN customers   c ON c.customer_id = o.customer_id
+JOIN order_items i ON i.order_id    = o.order_id
+JOIN products    p ON p.product_id  = i.product_id
+ORDER BY o.order_id, p.name;
+
+-- SELF JOIN
+SELECT e.name AS employee, m.name AS manager
+FROM employees e
+LEFT JOIN employees m ON m.employee_id = e.manager_id;
+
+-- CROSS JOIN
+SELECT TOP 6 c.name AS category, s.tshirt FROM categories c CROSS JOIN (VALUES (N'S'), (N'M'), (N'L')) AS s(tshirt);
+GO

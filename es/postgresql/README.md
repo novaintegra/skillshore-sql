@@ -1,0 +1,45 @@
+# SQL desde cero con PostgreSQL
+
+Catorce lecciones prácticas con una sola base de datos: la tienda online `skillshore_shop`. Cada carpeta tiene un archivo `lesson.sql` y un `README.md` con ejercicios.
+
+> Probado: las 14 lecciones se ejecutaron completas, en orden, en PostgreSQL 16.
+
+## Requisitos
+
+- PostgreSQL 14 o superior y la herramienta `psql` (también sirve pgAdmin o la extensión de PostgreSQL para VS Code).
+- Un usuario con permiso para crear bases de datos (por defecto `postgres`).
+
+## Cómo se usa
+
+Ejecuta las lecciones **en orden**, porque cada una se apoya en la anterior:
+
+```bash
+psql -U postgres -f 01-create-database/lesson.sql
+psql -U postgres -f 02-tables/lesson.sql
+# ...
+```
+
+O todas de una vez con `run-all` (ver los scripts de esta carpeta). Esto borra y recrea la base `skillshore_shop`.
+
+## Lecciones
+
+| # | Tema |
+| --- | --- |
+| 01 | [Crear la base de datos](01-create-database) |
+| 02 | [Tablas](02-tables) |
+| 03 | [Relaciones (llaves foráneas)](03-relationships) |
+| 04 | [CRUD](04-crud) |
+| 05 | [Índices](05-indexes) |
+| 06 | [Consultas con SELECT](06-queries) |
+| 07 | [Operadores](07-operators) |
+| 08 | [JOIN: inner, left, right, full outer](08-joins) |
+| 09 | [Agrupaciones](09-grouping) |
+| 10 | [HAVING](10-having) |
+| 11 | [ROLLUP, CUBE, GROUPING SETS](11-cube) |
+| 12 | [CTE](12-cte) |
+| 13 | [Vistas](13-views) |
+| 14 | [Funciones y procedimientos almacenados](14-stored-procedures) |
+
+## Otros motores
+
+Mismas lecciones y mismos datos en los demás motores. Diferencias: [`../DIALECTS.md`](../DIALECTS.md).
