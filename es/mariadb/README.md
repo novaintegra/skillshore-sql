@@ -1,8 +1,8 @@
 # SQL desde cero con MariaDB
 
-Catorce lecciones prácticas con una sola base de datos: la tienda online `skillshore_shop`. Cada carpeta tiene un archivo `lesson.sql` y un `README.md` con ejercicios.
+Quince lecciones prácticas con una sola base de datos: la tienda online `skillshore_shop`. Cada carpeta tiene un archivo `lesson.sql` y un `README.md` con ejercicios.
 
-> Probado: las 14 lecciones se ejecutaron completas, en orden, en MariaDB 10.11. Para MySQL 8 hay unas pocas diferencias (ver la sección al final y [`../DIALECTS.md`](../DIALECTS.md)); esa versión no se probó.
+> Probado: las 15 lecciones se ejecutaron completas, en orden, en MariaDB 10.11. Para MySQL 8 hay unas pocas diferencias (ver la sección al final y [`../DIALECTS.md`](../DIALECTS.md)); esa versión no se probó.
 
 ## Requisitos
 
@@ -39,6 +39,7 @@ O todas de una vez con `run-all` (ver los scripts de esta carpeta). Esto borra y
 | 12 | [CTE](12-cte) |
 | 13 | [Vistas](13-views) |
 | 14 | [Funciones y procedimientos almacenados](14-stored-procedures) |
+| 15 | [Funciones de ventana](15-window-functions) |
 
 ## Si usas MySQL 8
 

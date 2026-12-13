@@ -2,7 +2,7 @@
 
 > 🎬 Los videos del curso «SQL desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/sql/1) y en [esta lista de YouTube](https://www.youtube.com/watch?v=SbV-eUmaHso&list=PLTVr11RroEA8). El curso usa su propia base de datos de práctica; este repositorio es práctica adicional con la tienda `skillshore_shop` en cuatro motores.
 
-Catorce lecciones prácticas con una sola base de datos de ejemplo (la tienda online `skillshore_shop`), escritas para cuatro motores. Mismas lecciones, mismos datos, mismas carpetas.
+Quince lecciones prácticas con una sola base de datos de ejemplo (la tienda online `skillshore_shop`), escritas para cuatro motores. Mismas lecciones, mismos datos, mismas carpetas.
 
 ## Elige tu motor
 

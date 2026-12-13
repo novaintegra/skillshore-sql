@@ -1,8 +1,8 @@
 # SQL from scratch with PostgreSQL
 
-Fourteen hands-on lessons on a single database: the `skillshore_shop` online shop. Each folder has a `lesson.sql` file and a `README.md` with exercises.
+Fifteen hands-on lessons on a single database: the `skillshore_shop` online shop. Each folder has a `lesson.sql` file and a `README.md` with exercises.
 
-> Tested: all 14 lessons ran completely, in order, on PostgreSQL 16.
+> Tested: all 15 lessons ran completely, in order, on PostgreSQL 16.
 
 ## Requirements
 
@@ -39,6 +39,7 @@ Or all at once with `run-all` (see the scripts in this folder). This drops and r
 | 12 | [CTE](12-cte) |
 | 13 | [Views](13-views) |
 | 14 | [Functions and stored procedures](14-stored-procedures) |
+| 15 | [Window functions](15-window-functions) |
 
 ## Other engines
 

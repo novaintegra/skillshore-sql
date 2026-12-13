@@ -1,6 +1,6 @@
 # SQL desde cero con Oracle
 
-Catorce lecciones prácticas con una sola base de datos: la tienda online `skillshore_shop`. Cada carpeta tiene un archivo `lesson.sql` y un `README.md` con ejercicios.
+Quince lecciones prácticas con una sola base de datos: la tienda online `skillshore_shop`. Cada carpeta tiene un archivo `lesson.sql` y un `README.md` con ejercicios.
 
 > **Sin probar:** estos scripts se escribieron siguiendo la documentación de Oracle, pero no se ejecutaron en una base Oracle real. Si encuentras un error, abre un *issue*.
 
@@ -39,6 +39,7 @@ O todas de una vez con `run-all` (ver los scripts de esta carpeta). Esto borra y
 | 12 | [CTE](12-cte) |
 | 13 | [Vistas](13-views) |
 | 14 | [Funciones y procedimientos almacenados](14-stored-procedures) |
+| 15 | [Funciones de ventana](15-window-functions) |
 
 ## Otros motores
 

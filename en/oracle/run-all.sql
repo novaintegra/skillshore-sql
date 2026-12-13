@@ -17,4 +17,5 @@ CONNECT skillshore_shop/skillshore@localhost/&3
 @12-cte/lesson.sql
 @13-views/lesson.sql
 @14-stored-procedures/lesson.sql
+@15-window-functions/lesson.sql
 EXIT

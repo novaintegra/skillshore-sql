@@ -13,6 +13,7 @@ This table summarizes what changes between the lesson versions. PostgreSQL was f
 | Alias in `GROUP BY` | Yes | Yes | No: repeat the expression | No: repeat the expression |
 | `ROLLUP` / `CUBE` / `GROUPING SETS` | Yes | Only `WITH ROLLUP`; `CUBE` is emulated with `UNION` | Yes | Yes |
 | Recursive CTE | `WITH RECURSIVE` | `WITH RECURSIVE` | `WITH` | `WITH` (with a column list) or `CONNECT BY` |
+| Window functions (`OVER`) | Yes | Yes, since 10.2 | Yes; `ROWS` frame and `LAG`/`LEAD` since 2012 | Yes |
 | Materialized view | `MATERIALIZED VIEW` | Not available: reloaded table | Indexed view (limited): a reloaded table is used | `MATERIALIZED VIEW` |
 | Return modified rows | `RETURNING` | Only on `INSERT` and `DELETE` | `OUTPUT inserted.*` | `RETURNING ... INTO` (PL/SQL) |
 | Procedures | `plpgsql` + `CALL` | `DELIMITER //` + `CALL` | `CREATE OR ALTER PROCEDURE` + `EXEC` | PL/SQL + `/` |

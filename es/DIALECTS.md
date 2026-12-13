@@ -13,6 +13,7 @@ Esta tabla resume lo que cambia entre las versiones de las lecciones. PostgreSQL
 | Alias en `GROUP BY` | Sí | Sí | No: repetir la expresión | No: repetir la expresión |
 | `ROLLUP` / `CUBE` / `GROUPING SETS` | Sí | Solo `WITH ROLLUP`; `CUBE` se simula con `UNION` | Sí | Sí |
 | CTE recursiva | `WITH RECURSIVE` | `WITH RECURSIVE` | `WITH` | `WITH` (con lista de columnas) o `CONNECT BY` |
+| Funciones de ventana (`OVER`) | Sí | Sí, desde 10.2 | Sí; marco `ROWS` y `LAG`/`LEAD` desde 2012 | Sí |
 | Vista materializada | `MATERIALIZED VIEW` | No existe: tabla recargada | Vista indexada (limitada): se usa tabla recargada | `MATERIALIZED VIEW` |
 | Devolver filas modificadas | `RETURNING` | Solo en `INSERT` y `DELETE` | `OUTPUT inserted.*` | `RETURNING ... INTO` (PL/SQL) |
 | Procedimientos | `plpgsql` + `CALL` | `DELIMITER //` + `CALL` | `CREATE OR ALTER PROCEDURE` + `EXEC` | PL/SQL + `/` |
