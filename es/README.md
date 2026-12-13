@@ -1,6 +1,6 @@
 # SQL desde cero: PostgreSQL, MariaDB, SQL Server y Oracle
 
-> 🎬 Los videos del curso «SQL desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos#sql).
+> 🎬 Los videos del curso «SQL desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/sql/1).
 
 Catorce lecciones prácticas con una sola base de datos de ejemplo (la tienda online `skillshore_shop`), escritas para cuatro motores. Mismas lecciones, mismos datos, mismas carpetas.
 
