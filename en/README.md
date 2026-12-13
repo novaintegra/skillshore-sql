@@ -1,6 +1,6 @@
 # SQL from scratch: PostgreSQL, MariaDB, SQL Server and Oracle
 
-> 🎬 You can find the course videos at [Skillshore.co](https://skillshore.co).
+> 🎬 You can find the videos of the course “SQL from scratch” at [Skillshore.co](https://skillshore.co/en/courses#sql).
 
 Fourteen hands-on lessons on a single sample database (the `skillshore_shop` online shop), written for four engines. Same lessons, same data, same folders.
 
