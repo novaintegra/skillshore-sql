@@ -1,5 +1,7 @@
 # SQL desde cero: PostgreSQL, MariaDB, SQL Server y Oracle
 
+> 🎬 Los videos de los cursos los encuentras en [Skillshore.co](https://skillshore.co).
+
 Catorce lecciones prácticas con una sola base de datos de ejemplo (la tienda online `skillshore_shop`), escritas para cuatro motores. Mismas lecciones, mismos datos, mismas carpetas.
 
 ## Elige tu motor

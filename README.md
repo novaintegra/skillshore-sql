@@ -2,6 +2,8 @@
 
 **Español** · [English](#english)
 
+> 🎬 Los videos de los cursos los encuentras en [Skillshore.co](https://skillshore.co).
+
 Lecciones prácticas de SQL con una base de datos de ejemplo (la tienda `skillshore_shop`), en cuatro motores: PostgreSQL, MariaDB, SQL Server y Oracle.
 
 - Empieza por [`es/README.md`](es/README.md).
@@ -9,6 +11,8 @@ Lecciones prácticas de SQL con una base de datos de ejemplo (la tienda `skillsh
 - Licencia MIT. Material de práctica de [Skillshore](https://skillshore.co), por NOVAINTEGRA SAS.
 
 ## English
+
+> 🎬 You can find the course videos at [Skillshore.co](https://skillshore.co).
 
 Hands-on SQL lessons with a sample database (the `skillshore_shop` store), for four engines: PostgreSQL, MariaDB, SQL Server and Oracle.
 
