@@ -2,7 +2,7 @@
 
 **Español** · [English](#english)
 
-> 🎬 Los videos del curso «SQL desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/sql/1).
+> 🎬 Los videos del curso «SQL desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/sql/1) y en [esta lista de YouTube](https://www.youtube.com/watch?v=SbV-eUmaHso&list=PLTVr11RroEA8). El curso usa su propia base de datos de práctica; este repositorio es práctica adicional con la tienda `skillshore_shop` en cuatro motores.
 
 Lecciones prácticas de SQL con una base de datos de ejemplo (la tienda `skillshore_shop`), en cuatro motores: PostgreSQL, MariaDB, SQL Server y Oracle.
 
@@ -12,7 +12,7 @@ Lecciones prácticas de SQL con una base de datos de ejemplo (la tienda `skillsh
 
 ## English
 
-> 🎬 You can find the videos of the course “SQL from scratch” at [Skillshore.co](https://skillshore.co/en/courses/sql/1).
+> 🎬 You can find the videos of the course “SQL from scratch” at [Skillshore.co](https://skillshore.co/en/courses/sql/1) and in [this YouTube playlist](https://www.youtube.com/watch?v=SbV-eUmaHso&list=PLTVr11RroEA8). The videos are in Spanish. The course uses its own practice database; this repository is extra practice with the `skillshore_shop` store on four engines.
 
 Hands-on SQL lessons with a sample database (the `skillshore_shop` store), for four engines: PostgreSQL, MariaDB, SQL Server and Oracle.
 
